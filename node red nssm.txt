@@ -1,0 +1,6 @@
+C:\Users\KONE MOHAMED\AppData\Roaming\npm\
+
+_Path : C:\Users\KONE MOHAMED\AppData\Roaming\npm\node-red.cmd
+_Startup Dir : C:\Users\KONE MOHAMED\.node-red\
+_Arguments : --settings "C:\Users\KONE MOHAMED\.node-red\settings.js"
+_Name : node-red

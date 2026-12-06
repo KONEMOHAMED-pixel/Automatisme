@@ -1,0 +1,1 @@
+ALTER TABLE Employees ALTER COLUMN Salary DECIMAL(12, 2);
